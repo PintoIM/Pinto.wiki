@@ -3,6 +3,8 @@ Pinto! currently uses version 4.0 of .NET Framework, this is to allow support fo
 This means that Pinto! runs on most operating systems (Windows XP+) (and on most unix platforms with the help of [Wine](https://www.winehq.org/))<br>
 NOTE: Some people might think that Pinto! should work fine under just Mono, and no, it doesn't, you **must** use wine with wine-mono installed (you are prompted to install it when creating a prefix, or can be installed with wine-tricks later)
 
+⚠ These versions of Windows have reached their end of life a long time ago, most minor issues related to them won't be resolved
+
 ## Windows 7
 To run Pinto! on Windows 7, make sure you have the [latest .NET Framework](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48v) installed
 
