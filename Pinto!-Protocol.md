@@ -47,3 +47,53 @@ Response template from "heartbeat.php":<br>
 ```
 
 Possible (official) responses from "heartbeat.php":<br>
+<table>
+  <tr>
+    <th>HTTP Status Code</th>
+    <th>Status</th>
+    <th>Error</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>200</td>
+    <td>Created server</td>
+    <td>N/A</td>
+    <td>When a server entry has been created</td>
+  </tr>
+  <tr>
+    <td>200</td>
+    <td>Updated server</td>
+    <td>N/A</td>
+    <td>When the existing server entry has been updated</td>
+  </tr>
+  <tr>
+    <td>400</td>
+    <td>Error</td>
+    <td>Bad request</td>
+    <td>When the specified POST data is invalid/incomplete</td>
+  </tr>
+  <tr>
+    <td>403</td>
+    <td>Error</td>
+    <td>Unauthorized</td>
+    <td>When you try to use the tag "official" without being on the allow list</td>
+  </tr>
+  <tr>
+    <td>405</td>
+    <td>Error</td>
+    <td>Bad HTTP method</td>
+    <td>When you don't perform a POST request</td>
+  </tr>
+  <tr>
+    <td>500</td>
+    <td>Error</td>
+    <td>Unable to {OPERATION}</td>
+    <td>When the attempted operation fails</td>
+  </tr>
+</table>
