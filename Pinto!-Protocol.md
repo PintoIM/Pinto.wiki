@@ -104,3 +104,5 @@ PMSG \<SIZE\> \<ID\> \<DATA\>
 - <DATA>: The data of the packet sent (can be absent)
 
 NOTE: If the size doesn't exactly match the data sent, data corruption will occur (waiting for data or reading too much, inevitability reading other packets incorrectly)
+
+ℹTo be expanded later (when I am not laughing at [S O R S E](https://www.youtube.com/watch?v=YbMSVGZSkBw))
