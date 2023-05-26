@@ -7,11 +7,11 @@ The current version (as of writting this, 26.5.2023) has a <u>p</u>rotocol <u>v<
 - The protocol currently has no encryption (this will also be addressed in future releases)
 
 # Pinto! Server Listing
-The Pinto! server listing is a web server that receives "heartbeats" (or pings) from Pinto! servers to show them in one convinient place
+The Pinto! server listing is a web server that receives "heartbeats" (or pings) from Pinto! servers to show them in one convinient place<br>
 ![image](https://github.com/PintoIM/Pinto/assets/66838724/c818f15c-4cc8-415f-a919-c45ade7cbb5f)
 
 All requests/responses are in JSON<br>
-The reply from "servers.php" is as follows:
+The reply from "servers.php" is as follows:<br>
 ```
 [
 {
@@ -36,7 +36,7 @@ The reply from "servers.php" is as follows:
 ]
 ```
 
-Request template to "heartbeat.php":
+Request template to "heartbeat.php":<br>
 ```
 {
 	"name": "<the name of the server>",
@@ -48,7 +48,7 @@ Request template to "heartbeat.php":
 ```
 NOTE: The IP of the server is determined by the IP of the requester
 
-Response template of "heartbeat.php":
+Response template of "heartbeat.php":<br>
 ```
 {
 	"status": "<the status or Error>",
