@@ -91,3 +91,5 @@ Possible (official) responses from "heartbeat.php":<br>
     <td>When the attempted operation fails</td>
   </tr>
 </table>
+
+For more information, visit [the server listing software source code](https://github.com/PintoIM/PintoServerListing)
