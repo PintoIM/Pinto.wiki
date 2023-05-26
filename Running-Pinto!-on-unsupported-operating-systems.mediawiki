@@ -3,3 +3,9 @@ This means that Pinto! runs on most operating systems (Windows XP+) (and on most
 
 == Windows 7 ==
 blank
+
+== Windows 7 ==
+blank
+
+== Windows 7 ==
+blank
