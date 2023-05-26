@@ -8,9 +8,9 @@ The current version (as of writting this, 26.5.2023) has a <u>p</u>rotocol <u>v<
 
 # Pinto! Server Listing
 The Pinto! server listing is a web server that receives "heartbeats" (or pings) from Pinto! servers to show them in one convinient place<br>
+All requests/responses are in JSON<br>
 ![image](https://github.com/PintoIM/Pinto/assets/66838724/c818f15c-4cc8-415f-a919-c45ade7cbb5f)
 
-All requests/responses are in JSON<br>
 Response template from "servers.php"<br>
 ```
 [
@@ -45,3 +45,5 @@ Response template from "heartbeat.php":<br>
 	"error": "<the error, if the status is not Error then this key doesn't exist>"
 }
 ```
+
+Possible (official) responses from "heartbeat.php":<br>
