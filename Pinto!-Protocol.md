@@ -55,12 +55,6 @@ Possible (official) responses from "heartbeat.php":<br>
     <th>Description</th>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
     <td>200</td>
     <td>Created server</td>
     <td>N/A</td>
