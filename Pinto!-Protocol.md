@@ -5,6 +5,7 @@ The current version (as of writting this, 26.5.2023) has a <u>p</u>rotocol <u>v<
 - Default port is 2407
 - The connection takes place (as of writting this, UDP will be added later, but only for p2p) only on TCP
 - The protocol currently has no encryption (this will also be addressed in future releases)
+- The protocol data is big endian
 
 # Pinto! Server Listing
 The Pinto! server listing is a web server that receives "heartbeats" (or pings) from Pinto! servers to show them in one convinient place<br>
@@ -93,3 +94,12 @@ Possible (official) responses from "heartbeat.php":<br>
 </table>
 
 For more information, visit [the server listing software source code](https://github.com/PintoIM/PintoServerListing)
+
+# Packet structure
+PMSG <SIZE> <ID> <DATA>
+
+- SIZE: An integer sent as 4 bytes
+- ID: An integer sent as 4 bytes
+- DATA: The data of the packet sent (can be absent)
+
+NOTE: If the size doesn't exactly match the data sent, data corruption will occur (waiting for data or reading too much, inevitability reading other packets incorrectly)
