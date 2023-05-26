@@ -96,10 +96,11 @@ Possible (official) responses from "heartbeat.php":<br>
 For more information, visit [the server listing software source code](https://github.com/PintoIM/PintoServerListing)
 
 # Packet structure
-PMSG <SIZE> <ID> <DATA>
+PMSG \<SIZE\> \<ID\> \<DATA\>
 
-- SIZE: An integer sent as 4 bytes
-- ID: An integer sent as 4 bytes
-- DATA: The data of the packet sent (can be absent)
+- PMSG: The packet header
+- <SIZE>: An integer sent as 4 bytes
+- <ID>: An integer sent as 4 bytes
+- <DATA>: The data of the packet sent (can be absent)
 
 NOTE: If the size doesn't exactly match the data sent, data corruption will occur (waiting for data or reading too much, inevitability reading other packets incorrectly)
