@@ -25,3 +25,5 @@ Most web-related functions won't work on this version of Windows, unless you use
 Pinto! has recently moved to .NET Framework 4.6 which is not officially supported by Microsoft on Windows XP, the last officially supported version is .NET Framework 4.0 which we don't support
 
 There is a way to get .NET Framework 4.6 with [OneCore API](https://github.com/Skulltrail192/One-Core-API-Binaries), however we won't give any kind of support if you do this and also we won't provide any guide on how to get Pinto! running
+
+⚠ WE ARE NOT RESPONSIBLE FOR ANY DAMAGES CAUSED BY USING ONECORE API ⚠
