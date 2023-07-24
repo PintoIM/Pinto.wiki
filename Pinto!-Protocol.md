@@ -108,7 +108,7 @@ NOTE: If the size doesn't exactly match the data sent, data corruption will occu
 # Pinto Token Acquire Protocol (PTAP)
 
 PTAP is the protocol used by Pinto to acquire an authentication token
-PTAP servers listen on the same port as the normal server but require clients to send byte 0xDF to identify themselves
+PTAP servers listen on the same port (and has the same details as PMSG) as the normal server but require clients to send byte 0xDF to identify themselves
 
 A normal PTAP procedure follows the following steps:
 - Client (c) connects to the server (s)
