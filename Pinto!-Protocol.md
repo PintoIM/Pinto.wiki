@@ -105,4 +105,32 @@ PMSG \<SIZE\> \<ID\> \<DATA\>
 
 NOTE: If the size doesn't exactly match the data sent, data corruption will occur (waiting for data or reading too much, inevitability reading other packets incorrectly)
 
-ℹTo be expanded later (when I am not laughing at [S O R S E](https://www.youtube.com/watch?v=YbMSVGZSkBw))
+# Pinto Token Acquire Protocol (PTAP)
+
+PTAP is the protocol used by Pinto to acquire an authentication token
+PTAP servers listen on the same port as the normal server but require clients to send byte 0xDF to identify themselves
+
+A normal PTAP procedure follows the following steps:
+- Client (c) connects to the server (s)
+C -> S: 0xDF (identification byte)
+S -> C: 0xFF (identification byte)
+C -> S: 0x1cZXhhbXBsZTpwYXNzd29yZDpiMS4w (data size + data encoded as base64, in this case the data is example:password:b1.0 as in username:password:client version)
+S -> C: 0x58ZXhhbXBsZS4xNjkwMjA4ODQxMjE1LjAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAw (data size + data encoded as base64, in this case the data is example.1690208841215.00000000000000000000000000000000000000000000 as in username.login time in unix milis.random sequence decided by the server)
+- Client disconnects
+
+An example sequence with an error result:
+- Client (c) connects to the server (s)
+C -> S: 0xDF (identification byte)
+S -> C: 0xFF (identification byte)
+C -> S: 0x1cZXhhbXBsZTpwYXNzd29yZDpiMS4w (data size + data encoded as base64, in this case the data is example:password:b1.0 as in username:password:client version)
+S -> C: 0x20ZXJyb3IuaW52YWxpZF91c2VybmFtZQ== (data size + data encoded as base 64, in this case the data is error.invalid_username as in error.errorinfo)
+- Client disconnects
+
+The following errors are valid:
+- invalid_username (the requested username is invalid)
+- invalid_password (the requested username is valid, but the provided password wasn't)
+- outdated_client (the specified client version is outdated and unsupported by the server) (note to custom clients: please do not spoof this entry to a newer version to allow logging in with older networking and properly update the code before changing this entry)
+- server_error (something went wrong on the server side, nothing you can do about this)
+
+
+
