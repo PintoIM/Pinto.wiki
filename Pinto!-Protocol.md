@@ -112,18 +112,18 @@ PTAP servers listen on the same port (and has the same details as PMSG) as the n
 
 A normal PTAP procedure follows the following steps:
 - Client (c) connects to the server (s)
-C -> S: 0xDF (identification byte)
-S -> C: 0xFF (identification byte)
-C -> S: 0x1cZXhhbXBsZTpwYXNzd29yZDpiMS4w (data size + data encoded as base64, in this case the data is example:password:b1.0 as in username:password:client version)
-S -> C: 0x58ZXhhbXBsZS4xNjkwMjA4ODQxMjE1LjAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAw (data size + data encoded as base64, in this case the data is example.1690208841215.00000000000000000000000000000000000000000000 as in username.login time in unix milis.random sequence decided by the server)
+- C -> S: 0xDF (identification byte)
+- S -> C: 0xFF (identification byte)
+- C -> S: 0x1cZXhhbXBsZTpwYXNzd29yZDpiMS4w (data size + data encoded as base64, in this case the data is example:password:b1.0 as in username:password:client version)
+- S -> C: 0x58ZXhhbXBsZS4xNjkwMjA4ODQxMjE1LjAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAw (data size + data encoded as base64, in this case the data is example.1690208841215.00000000000000000000000000000000000000000000 as in username.login time in unix milis.random sequence decided by the server)
 - Client disconnects
 
 An example sequence with an error result:
 - Client (c) connects to the server (s)
-C -> S: 0xDF (identification byte)
-S -> C: 0xFF (identification byte)
-C -> S: 0x1cZXhhbXBsZTpwYXNzd29yZDpiMS4w (data size + data encoded as base64, in this case the data is example:password:b1.0 as in username:password:client version)
-S -> C: 0x20ZXJyb3IuaW52YWxpZF91c2VybmFtZQ== (data size + data encoded as base 64, in this case the data is error.invalid_username as in error.errorinfo)
+- C -> S: 0xDF (identification byte)
+- S -> C: 0xFF (identification byte)
+- C -> S: 0x1cZXhhbXBsZTpwYXNzd29yZDpiMS4w (data size + data encoded as base64, in this case the data is example:password:b1.0 as in username:password:client version)
+- S -> C: 0x20ZXJyb3IuaW52YWxpZF91c2VybmFtZQ== (data size + data encoded as base 64, in this case the data is error.invalid_username as in error.errorinfo)
 - Client disconnects
 
 The following errors are valid:
