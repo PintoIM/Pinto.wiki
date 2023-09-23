@@ -1,4 +1,4 @@
-> [!NOTE]  
+> **Note**
 > This page is outdated and needs a refresh
 
 The Pinto! Messaging Protocol (PMSG) is the protocol used by Pinto!<br>
