@@ -1,6 +1,3 @@
-> **Note**
-> This page is outdated and needs a refresh
-
 The Pinto! Messaging Protocol (PMSG) is the protocol used by Pinto!<br>
 The current version (as of writting this, 26.5.2023) has a <u>p</u>rotocol <u>v</u>ersion <u>n</u>umber (PVN) of 0
 
