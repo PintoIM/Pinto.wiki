@@ -1,10 +1,10 @@
 The Pinto! Messaging Protocol (PMSG) is the protocol used by Pinto!<br>
-The current version (as of writting this, 26.5.2023) has a <u>p</u>rotocol <u>v</u>ersion <u>n</u>umber (PVN) of 0
+The current version (as of writting this, 12.10.2023) has a <u>p</u>rotocol <u>v</u>ersion <u>n</u>umber (PVN) of 3
 
 # General Information
 - Default port is 2407
-- The connection takes place (as of writting this, UDP will be added later, but only for p2p) only on TCP
-- The protocol currently has no encryption (this will also be addressed in future releases)
+- The connection takes place on TCP and on UDP (only for calls, they are not documented tho)
+- The protocol currently has AES-256 encryption (the key is shared by RSA)
 - The protocol data is big endian
 
 # Pinto! Server Listing
@@ -95,42 +95,22 @@ Possible (official) responses from "heartbeat.php":<br>
 
 For more information, visit [the server listing software source code](https://github.com/PintoIM/PintoServerListing)
 
-# Packet structure
-PMSG \<SIZE\> \<ID\> \<DATA\>
+# Handshaking
+When the client connects to the server, the server sends: the RSA public key size (32-bit BE integer as 4 bytes) + RSA public key<br>
+It's the client's job to verify the RSA public key and then continue handshaking<br>
+The client then generates an AES instance using a 256-bit key in CBC mode with PKCS7/PKCS5 padding<br>
+Then the client encrypts the AES key using the RSA public key and sends: the encrypted AES key length + the encrypted AES key<br>
+After that, the packets start flowing<br>
+
+# Structure of a packet
+PMSG \<IV:16\> \<EDS:4\> \<ED:EDS\>
 
 - PMSG: The packet header
-- <SIZE>: An integer sent as 4 bytes
-- <ID>: An integer sent as 4 bytes
-- <DATA>: The data of the packet sent (can be absent)
+- IV: The random IV used (16 bytes)
+- EDS: The size of the encrypted data (32-bit BE integer as 4 bytes)
+- ED: The encrypted data (EDS)
 
-NOTE: If the size doesn't exactly match the data sent, data corruption will occur (waiting for data or reading too much, inevitability reading other packets incorrectly)
-
-# Pinto Token Acquire Protocol (PTAP)
-
-PTAP is the protocol used by Pinto to acquire an authentication token
-PTAP servers listen on the same port (and has the same details as PMSG) as the normal server but require clients to send byte 0xDF to identify themselves
-
-A normal PTAP procedure follows the following steps:
-- Client (c) connects to the server (s)
-- C -> S: 0xDF (identification byte)
-- S -> C: 0xFF (identification byte)
-- C -> S: 0x1cZXhhbXBsZTpwYXNzd29yZDpiMS4w (data size + data encoded as base64, in this case the data is example:password:b1.0 as in username:password:client version)
-- S -> C: 0x58ZXhhbXBsZS4xNjkwMjA4ODQxMjE1LjAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAw (data size + data encoded as base64, in this case the data is example.1690208841215.00000000000000000000000000000000000000000000 as in username.login time in unix milis.random sequence decided by the server)
-- Client disconnects
-
-An example sequence with an error result:
-- Client (c) connects to the server (s)
-- C -> S: 0xDF (identification byte)
-- S -> C: 0xFF (identification byte)
-- C -> S: 0x1cZXhhbXBsZTpwYXNzd29yZDpiMS4w (data size + data encoded as base64, in this case the data is example:password:b1.0 as in username:password:client version)
-- S -> C: 0x20ZXJyb3IuaW52YWxpZF91c2VybmFtZQ== (data size + data encoded as base 64, in this case the data is error.invalid_username as in error.errorinfo)
-- Client disconnects
-
-The following errors are valid:
-- invalid_username (the requested username is invalid)
-- invalid_password (the requested username is valid, but the provided password wasn't)
-- outdated_client (the specified client version is outdated and unsupported by the server) (note to custom clients: please do not spoof this entry to a newer version to allow logging in with older networking and properly update the code before changing this entry)
-- server_error (something went wrong on the server side, nothing you can do about this)
-
-
-
+# Structure of the encrypted data
+\<ID\> \<DATA\>
+- ID: The packet ID (32-bit BE integer as 4 bytes)
+- DATA: The data of the packet sent (can be absent)
