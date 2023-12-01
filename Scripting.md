@@ -17,6 +17,7 @@ Now that you have your environment ready, it's time to script!<br>
 You can find a script template [here](https://github.com/PintoIM/Pinto/blob/main/Scripting/Pinto!%20Script%20Template.cs)<br>
 
 Here are some notes:
+- Pinto! scripts are loaded from %appdata%\Pinto!\scripts
 - The template script uses `//css_reference Pinto.exe` which expects that you have Pinto.exe and Pinto.pdb in the same directory as the script, so make sure to put those there
 - Auto Intellisense is broken, you must use Ctrl + Space when you want to get Intellisense
 - After opening your script file, make sure to open the project panel and load it
