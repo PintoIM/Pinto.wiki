@@ -1,5 +1,5 @@
 Pinto! introduced scripting in version b1.2<br>
-The scripting engine used is [CS-Script](https://www.cs-script.net/)<br>
+The scripting engine used is [CS-Script](https://www.cs-script.net/), albeit it's quite an old version so it works on .NET Framework 4.0<br>
 This article will help you setup a development environment for writing scripts
 
 ⚠️ The Pinto! source code is pretty rough and un-documented, so writing complex scripts requires decent knowledge of C# and programming in general<br>
