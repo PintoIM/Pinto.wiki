@@ -18,7 +18,7 @@ You can find a script template [here](https://github.com/PintoIM/Pinto/blob/main
 
 Here are some notes:
 - Pinto! scripts are loaded from %appdata%\Pinto!\scripts
-- The template script uses `//css_reference Pinto.exe` which expects that you have Pinto.exe and Pinto.pdb in the same directory as the script, so make sure to put those there _**so Intellisense works**_
+- The template script uses `//css_reference Pinto.exe` which expects that you have Pinto.exe, Pinto.pdb and Pinto.xml in the same directory as the script, so make sure to put those there _**so Intellisense works**_
 - Auto Intellisense is broken, you must use Ctrl + Space when you want to get Intellisense
 - After opening your script file, make sure to open the project panel and load it
 ![image](https://github.com/PintoIM/Pinto/assets/66838724/a747eb95-62ea-45f2-9ce6-dc42464049b7)
