@@ -18,7 +18,7 @@ You can find some example scripts [here](https://github.com/PintoIM/Pinto/tree/m
 
 Here are some notes:
 - Pinto! scripts are loaded from %appdata%\Pinto!\scripts
-- The template script uses `//css_reference Pinto.exe` which expects that you have Pinto.exe, Pinto.pdb and Pinto.xml in the same directory as the script, so make sure to put those there _**so Intellisense works**_
+- Most scripts use `//css_reference Pinto.exe` which expects that you have Pinto.exe, Pinto.pdb and Pinto.xml in the same directory as the scripts, so make sure to put those there _**so Intellisense works**_
 - Auto Intellisense is broken, you must use Ctrl + Space when you want to get Intellisense
 - After opening your script file, make sure to open the project panel and load it
 ![image](https://github.com/PintoIM/Pinto/assets/66838724/a747eb95-62ea-45f2-9ce6-dc42464049b7)
