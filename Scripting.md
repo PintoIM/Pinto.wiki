@@ -14,7 +14,7 @@ You should now be ready to write your first script
 
 # Actually scripting
 Now that you have your environment ready, it's time to script!<br>
-You can find a script template [here](https://github.com/PintoIM/Pinto/blob/main/Scripting/Pinto!%20Script%20Template.cs)<br>
+You can find some example scripts [here](https://github.com/PintoIM/Pinto/tree/main/Scripting)<br>
 
 Here are some notes:
 - Pinto! scripts are loaded from %appdata%\Pinto!\scripts
