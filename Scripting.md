@@ -9,7 +9,7 @@ This article will help you setup a development environment for writing scripts
 We are using Notepad++ for writing scripts and this is what the guide will help you setup<br>
 There are other alternative code editors supported by CS-Script but those are out of scope of this guide<br>
 We are hosting an already configured and ready-to-go portable installation of Notepad++ on our Github, which you can download [here](https://github.com/PintoIM/Pinto/raw/main/Scripting/Notepad++%207.9.2%20x64%20CS-Script.zip)<br>
-After downloading, **extract it** _**(DO NOT RUN IT IN YOUR ARCHIVE SOFTWARE)**_ and run `notepad++.exe` from the Notepad++ folder
+After downloading, **extract it** _**(DO NOT RUN IT IN YOUR ARCHIVE SOFTWARE)**_ and run `notepad++.exe` from the Notepad++ folder<br>
 You should now be ready to write your first script
 
 # Actually scripting
