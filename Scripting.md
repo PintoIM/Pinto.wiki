@@ -25,7 +25,7 @@ Here are some notes:
 - It is recommended to download the Pinto! source code to better understand how Pinto! is structured and what features you have available
 
 # IPintoScript
-[IPintoScript](https://github.com/PintoIM/Pinto/blob/main/Pinto/General/IPintoScript.cs) is an interface that defines your script. Pinto! uses it to call certain events.<br>
+[IPintoScript](https://github.com/PintoIM/Pinto/blob/main/Pinto/Scripting/IPintoScript.cs) is an interface that defines your script. Pinto! uses it to call certain events.<br>
 If you don't implement it, Pinto! will try to force-cast it to the correct type if you have the required methods<br>
 If Pinto! can't do that, your script will not load<br>
 
