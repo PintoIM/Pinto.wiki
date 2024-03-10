@@ -17,7 +17,9 @@ After installing the update, import [the registry script](https://raw.githubuser
 After installing the update and importing the registry script, open "Internet Options" or inetcpl.cpl in the "Run" box, go to "Advanced", scroll down till you see "Use TLS", make sure to check all "Use TLS" options, it is recommended that you un-check all "Use SSL" options, as SSL is quite outdated and unsecure and might also be used instead of TLS
 
 ## Windows Vista/XP
-To run Pinto! on Windows Vista or XP, make sure you have the [latest .NET Framework](https://download.microsoft.com/download/C/3/A/C3A5200B-D33C-47E9-9D70-2F7C65DAAD94/NDP46-KB3045557-x86-x64-AllOS-ENU.exe) installed (for Windows XP, the latest is .NET Framework 4.0)
+To run Pinto! on Windows Vista or XP, make sure you have the latest .NET Framework:
+- [Version 4.6 (Vista)](https://download.microsoft.com/download/C/3/A/C3A5200B-D33C-47E9-9D70-2F7C65DAAD94/NDP46-KB3045557-x86-x64-AllOS-ENU.exe) 
+- [Version 4.0 (XP)](https://download.microsoft.com/download/9/5/A/95A9616B-7A37-4AF6-BC36-D6EA96C8DAAE/dotNetFx40_Full_x86_x64.exe)
 
 > [!IMPORTANT]
 > Windows XP needs update KB2468871 installed as well, we currently host the [x86 version of the update](https://github.com/PintoIM/Pinto/blob/main/Support/.NET%20Framework%20KB2468871%20x86.exe)
