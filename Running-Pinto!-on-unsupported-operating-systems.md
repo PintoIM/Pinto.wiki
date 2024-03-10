@@ -19,7 +19,7 @@ After installing the update and importing the registry script, open "Internet Op
 ## Windows Vista/XP
 To run Pinto! on Windows Vista or XP, make sure you have the [latest .NET Framework](https://download.microsoft.com/download/C/3/A/C3A5200B-D33C-47E9-9D70-2F7C65DAAD94/NDP46-KB3045557-x86-x64-AllOS-ENU.exe) installed (for Windows XP, the latest is .NET Framework 4.0)
 
-> [!NOTE]
+> [!IMPORTANT]
 > Windows XP needs update KB2468871 installed as well, we currently host the [x86 version of the update](https://github.com/PintoIM/Pinto/blob/main/Support/.NET%20Framework%20KB2468871%20x86.exe)
 
 Most web-related functions won't work on these versions of Windows, unless you use a proxy, [ProxHTTPSProxy](https://github.com/PintoIM/Pinto/blob/main/Support/ProxHTTPSProxy.exe) is a good one and has been confirmed to work, more information on setup can be found [here](https://escargot.chat/services/messenger/forums/110002000195710/guide-using-proxhttpsproxy-on-windows-xp-vista-to-avoid-messenger-errors/)
